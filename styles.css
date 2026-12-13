@@ -247,6 +247,30 @@ button:focus-visible {
   align-items: end;
 }
 
+.hero-identity {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.35rem;
+}
+
+.portrait-frame {
+  flex: 0 0 auto;
+  width: 112px;
+  height: 138px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+}
+
+.portrait-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.13);
+}
+
 .hero-name {
   margin: 0;
   font-size: clamp(2.5rem, 5vw, 4.25rem);
@@ -989,6 +1013,11 @@ button:focus-visible {
   }
 
   .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-identity {
     flex-direction: column;
     align-items: flex-start;
   }
